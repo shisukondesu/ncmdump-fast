@@ -1,0 +1,23 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env / packaging
+.env
+.venv/
+env/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Tool output / personal data
+*.ncm
+*.flac
+*.mp3
+*.lrc
+*.jpg
+*.jpeg
+*.json.log
+unlocked/
